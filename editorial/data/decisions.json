@@ -2870,5 +2870,25 @@
       "D156",
       "D158"
     ]
+  },
+  {
+    "id": "D174",
+    "subject": "retreat",
+    "attribute": "conversation_format",
+    "value": {
+      "direction": "Most retreat conversations happen outside a moderated discussion with all eight men seated in a circle. Occasional gatherings and deliberate personal sharing remain possible. The examples are illustrative and do not establish particular scenes or individual habits.",
+      "author_wording": "the actual conversations at the retreat are for the most part NOT everyone in a circle having a moderated discussion. It could be two people out for a ciggarette, four people over the grill making meat, or semi-formal things where one person is sharing something personal about himself."
+    },
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Agam Rafaeli-Farhadian, Telegram messages 163199942 and 163220847, 2026-12-17; H1 of the retreat conversation handoff."
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": [
+      "D004"
+    ]
   }
 ]
