@@ -1,0 +1,66 @@
+[
+  {
+    "id": "M01",
+    "role": "husband"
+  },
+  {
+    "id": "M02",
+    "role": "husband"
+  },
+  {
+    "id": "M03",
+    "role": "husband"
+  },
+  {
+    "id": "M04",
+    "role": "husband"
+  },
+  {
+    "id": "M05",
+    "role": "husband"
+  },
+  {
+    "id": "M06",
+    "role": "husband"
+  },
+  {
+    "id": "M07",
+    "role": "husband"
+  },
+  {
+    "id": "M08",
+    "role": "husband"
+  },
+  {
+    "id": "F01",
+    "role": "wife"
+  },
+  {
+    "id": "F02",
+    "role": "wife"
+  },
+  {
+    "id": "F03",
+    "role": "wife"
+  },
+  {
+    "id": "F04",
+    "role": "wife"
+  },
+  {
+    "id": "F05",
+    "role": "wife"
+  },
+  {
+    "id": "F06",
+    "role": "wife"
+  },
+  {
+    "id": "F07",
+    "role": "wife"
+  },
+  {
+    "id": "F08",
+    "role": "wife"
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "D001",
+    "subject": "book",
+    "attribute": "title",
+    "value": "Hard Negotiations",
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Initial author instructions, 2026-12-17"
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D002",
+    "subject": "book",
+    "attribute": "historical_period",
+    "value": {
+      "from": "2002-10",
+      "to": "2027-10"
+    },
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Initial author instructions, 2026-12-17"
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D003",
+    "subject": "retreat",
+    "attribute": "year",
+    "value": 2030,
+    "status": "proposed",
+    "provenance": {
+      "kind": "author",
+      "source": "Initial author instructions, 2026-12-17"
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D004",
+    "subject": "retreat",
+    "attribute": "format",
+    "value": "self-organized healing retreat attended by the eight husbands",
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Initial author instructions, 2026-12-17"
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D005",
+    "subject": "husbands",
+    "attribute": "age_range_at_retreat",
+    "value": {
+      "min": 35,
+      "max": 50
+    },
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Initial author instructions, 2026-12-17"
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D006",
+    "subject": "husbands",
+    "attribute": "career_sectors",
+    "value": [
+      "technology",
+      "law",
+      "business",
+      "government"
+    ],
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Initial author instructions, 2026-12-17"
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D007",
+    "subject": "book",
+    "attribute": "female_protagonist_fraction_minimum",
+    "value": 0.5,
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Initial author instructions, 2026-12-17"
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D008",
+    "subject": "book",
+    "attribute": "themes",
+    "value": [
+      "careers",
+      "finances",
+      "sexuality",
+      "parenthood",
+      "military reserve duty",
+      "commitments outside the marriage"
+    ],
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Initial author instructions, 2026-12-17"
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D009",
+    "subject": "book",
+    "attribute": "couples_context",
+    "value": "eight Israeli couples",
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Initial author instructions, 2026-12-17"
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  },
+  {
+    "id": "D010",
+    "subject": "husbands",
+    "attribute": "professional_status",
+    "value": "career professionals",
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Initial author instructions, 2026-12-17"
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "depends_on": []
+  }
+]

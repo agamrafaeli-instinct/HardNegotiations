@@ -1,0 +1,12 @@
+{
+  "character": [
+    "name",
+    "profession",
+    "birth_date",
+    "history",
+    "protagonist"
+  ],
+  "couple": [
+    "financial_circumstances"
+  ]
+}

@@ -1,0 +1,31 @@
+[
+  {
+    "id": "HN-001",
+    "statement": "None of the eight couples would ever refinance their property, extracting ₪650,000 to help finance the husband's startup.",
+    "status": "committed",
+    "provenance": {
+      "kind": "author",
+      "source": "Initial author instructions, 2026-12-17"
+    },
+    "effective_from": null,
+    "effective_to": null,
+    "supersedes": null,
+    "subjects": [
+      "C01",
+      "C02",
+      "C03",
+      "C04",
+      "C05",
+      "C06",
+      "C07",
+      "C08"
+    ],
+    "forbids": {
+      "attribute": "property_refinance_for_husband_startup",
+      "value": {
+        "amount": 650000,
+        "currency": "ILS"
+      }
+    }
+  }
+]
